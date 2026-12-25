@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Ejemplo – Guía del huésped / Guest guide (EJEMPLO)</title>
+<style>
+:root{--c:#0f6b5c;--bg:#f6f3ec;--t:#222}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--t)}
+.ejemplo{background:#b42318;color:#fff;text-align:center;padding:8px 12px;font-weight:600;font-size:14px}
+header{background:var(--c);color:#fff;padding:20px 16px;text-align:center}
+header h1{margin:0 0 4px;font-size:1.6rem}
+header p{margin:0;opacity:.9}
+.lang{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.lang button{border:2px solid #fff;background:transparent;color:#fff;border-radius:20px;padding:6px 16px;cursor:pointer;font-size:15px}
+.lang button.on{background:#fff;color:var(--c);font-weight:700}
+main{max-width:720px;margin:0 auto;padding:12px}
+section{background:#fff;border-radius:12px;padding:14px 16px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.1);break-inside:avoid}
+h2{margin:0 0 8px;font-size:1.15rem;color:var(--c)}
+ul{margin:0;padding-left:20px}
+.wifi{font-size:1.1rem}
+.wifi code{background:#eef5f3;padding:2px 8px;border-radius:6px;font-size:1.05rem}
+button.copy{margin-left:6px;border:1px solid var(--c);background:#fff;color:var(--c);border-radius:6px;padding:3px 10px;cursor:pointer}
+.wa{display:block;text-align:center;background:#1e8e4e;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;margin:12px 0;font-size:1.1rem}
+.em td{padding:3px 12px 3px 0}
+.qr{text-align:center}
+.qr svg{width:220px;height:220px;display:block;margin:8px auto;background:#fff}
+.qr input{width:100%;padding:8px;font-size:14px;margin:6px 0}
+.qr button{padding:8px 18px;border-radius:8px;border:0;background:var(--c);color:#fff;font-size:15px;cursor:pointer}
+.small{font-size:13px;color:#666}
+[data-l]{display:none}
+html[lang=es] [data-l=es],html[lang=en] [data-l=en]{display:revert}
+footer{text-align:center;padding:16px;font-size:13px;color:#666}
+@media print{
+ .lang,.noprint,button.copy,.wa{display:none!important}
+ body{background:#fff}
+ section{box-shadow:none;border:1px solid #ccc}
+ .printqr{display:block!important}
+}
+.printqr{display:none}
+</style>
+</head>
+<body>
+<div class="ejemplo"><span data-l="es">EJEMPLO – casa ficticia, datos inventados. No es una propiedad real.</span><span data-l="en">SAMPLE – fictional house, made-up data. Not a real property.</span></div>
+<header>
+ <h1>Casa Ejemplo</h1>
+ <p><span data-l="es">Bienvenido · Guía del huésped</span><span data-l="en">Welcome · Guest guide</span></p>
+ <div class="lang"><button id="bes" class="on">Español</button><button id="ben">English</button></div>
+</header>
+<main>
+
+<section class="wifi">
+ <h2>Wifi</h2>
+ <p><span data-l="es">Red:</span><span data-l="en">Network:</span> <code id="ssid">CasaEjemplo</code> <button class="copy" data-c="ssid"><span data-l="es">Copiar</span><span data-l="en">Copy</span></button></p>
+ <p><span data-l="es">Clave:</span><span data-l="en">Password:</span> <code id="pw">ejemplo12345</code> <button class="copy" data-c="pw"><span data-l="es">Copiar</span><span data-l="en">Copy</span></button></p>
+</section>
+
+<section>
+ <h2 data-l="es">Reglas de la casa</h2><h2 data-l="en">House rules</h2>
+ <ul data-l="es">
+  <li>Silencio de 10:00 p. m. a 7:00 a. m.</li>
+  <li>No se fuma dentro de la casa; hay un patio para eso.</li>
+  <li>Solo los huéspedes registrados; avise si llegan visitas.</li>
+  <li>Cuide el agua y apague luces y aire al salir.</li>
+  <li>Mascotas: consultar antes por WhatsApp.</li>
+ </ul>
+ <ul data-l="en">
+  <li>Quiet hours: 10:00 pm to 7:00 am.</li>
+  <li>No smoking inside; please use the patio.</li>
+  <li>Registered guests only; tell us if visitors come.</li>
+  <li>Save water; turn off lights and A/C when you leave.</li>
+  <li>Pets: please ask first on WhatsApp.</li>
+ </ul>
+</section>
+
+<section>
+ <h2 data-l="es">Salida (check-out)</h2><h2 data-l="en">Check-out</h2>
+ <ul data-l="es">
+  <li>Hora de salida: 11:00 a. m.</li>
+  <li>Deje las llaves en la mesa de la entrada y cierre la puerta.</li>
+  <li>Saque la basura a la bolsa del patio.</li>
+  <li>¿Necesita salir más tarde? Pregunte con tiempo; según disponibilidad.</li>
+ </ul>
+ <ul data-l="en">
+  <li>Check-out time: 11:00 am.</li>
+  <li>Leave the keys on the entrance table and lock the door.</li>
+  <li>Put trash in the bag in the patio.</li>
+  <li>Need a later check-out? Ask ahead; subject to availability.</li>
+ </ul>
+</section>
+
+<section>
+ <h2 data-l="es">Emergencias en Nicaragua</h2><h2 data-l="en">Emergencies in Nicaragua</h2>
+ <table class="em">
+  <tr><td><span data-l="es">Policía</span><span data-l="en">Police</span></td><td><a href="tel:118"><b>118</b></a></td></tr>
+  <tr><td><span data-l="es">Bomberos</span><span data-l="en">Fire</span></td><td><a href="tel:115"><b>115</b></a></td></tr>
+  <tr><td><span data-l="es">Cruz Roja (ambulancia)</span><span data-l="en">Red Cross (ambulance)</span></td><td><a href="tel:128"><b>128</b></a></td></tr>
+ </table>
+ <p class="small" data-l="es">Anfitrión: confirme estos números y añada el centro de salud más cercano antes de publicar.</p>
+ <p class="small" data-l="en">Host: confirm these numbers and add the nearest clinic before publishing.</p>
+</section>
+
+<section>
+ <h2 data-l="es">Recomendaciones (genéricas de ejemplo)</h2><h2 data-l="en">Recommendations (generic sample)</h2>
+ <ul data-l="es">
+  <li><b>Comer:</b> comedores y fritangas del centro; pruebe nacatamal, vigorón o quesillo.</li>
+  <li><b>Artesanías:</b> mercado de artesanías de Masaya y talleres de cerámica de San Juan de Oriente.</li>
+  <li><b>Pasear:</b> centro histórico de Granada y la laguna de Apoyo.</li>
+  <li><b>Moverse:</b> taxis y buses locales; acuerde la tarifa antes de subir.</li>
+  <li><b>Compras:</b> supermercado y farmacia cerca; pregunte al anfitrión.</li>
+ </ul>
+ <ul data-l="en">
+  <li><b>Eat:</b> local comedores and street grills downtown; try nacatamal, vigorón or quesillo.</li>
+  <li><b>Crafts:</b> Masaya crafts market and the pottery workshops of San Juan de Oriente.</li>
+  <li><b>Explore:</b> Granada's historic center and Laguna de Apoyo.</li>
+  <li><b>Getting around:</b> local taxis and buses; agree on the fare before you ride.</li>
+  <li><b>Shopping:</b> supermarket and pharmacy nearby; ask your host.</li>
+ </ul>
+ <p class="small" data-l="es">En la guía real, el anfitrión pone aquí sus lugares preferidos, con nombre y dirección.</p>
+ <p class="small" data-l="en">In a real guide the host lists favorite places here, with names and addresses.</p>
+</section>
+
+<a class="wa" id="wa" href="https://wa.me/50500000000?text=Hola%20(EJEMPLO)" target="_blank" rel="noopener">
+ <span data-l="es">Escribir al anfitrión por WhatsApp</span><span data-l="en">Message your host on WhatsApp</span></a>
+
+<section class="qr noprint">
+ <h2 data-l="es">Código QR imprimible</h2><h2 data-l="en">Printable QR code</h2>
+ <p class="small" data-l="es">Pegue aquí la dirección donde publique la guía y pulse «Generar». Imprima la página: solo sale el QR y la guía.</p>
+ <p class="small" data-l="en">Paste the address where the guide is published and press “Generate”. Print the page: only the QR and guide are printed.</p>
+ <input id="url" value="https://ejemplo.invalid/casa-ejemplo" aria-label="URL">
+ <button id="gen"><span data-l="es">Generar</span><span data-l="en">Generate</span></button>
+ <button id="prt"><span data-l="es">Imprimir</span><span data-l="en">Print</span></button>
+ <div id="qrbox"></div>
+</section>
+<section class="printqr qr" id="pq">
+ <h2><span data-l="es">Escanee para ver la guía</span><span data-l="en">Scan to open the guide</span></h2>
+ <div id="qrprint"></div>
+</section>
+</main>
+<footer><span data-l="es">Guía de muestra. Funciona sin internet y sin suscripción.</span><span data-l="en">Sample guide. Works offline, no subscription.</span></footer>
+
+<script>
+(function(){
+"use strict";
+/* Generador QR mínimo (modo byte, corrección M, versiones 1-10), sin dependencias. */
+function qr(text){
+ var bytes=Array.prototype.slice.call(new TextEncoder().encode(text));
+ var ECC=[10,16,26,18,24,16,18,22,22,26],BLK=[1,1,1,2,2,4,4,4,5,5];
+ function raw(v){var r=(16*v+128)*v+64;if(v>=2){var n=Math.floor(v/7)+2;r-=(25*n-10)*n-55;if(v>=7)r-=36;}return r;}
+ var ver,cap;
+ for(ver=1;ver<=10;ver++){cap=Math.floor(raw(ver)/8)-ECC[ver-1]*BLK[ver-1];if(bytes.length+2+(ver>9?1:0)<=cap)break;}
+ if(ver>10)throw new Error("URL demasiado larga");
+ var size=ver*4+17,i,j;
+ var bits=[];function put(v,n){for(var k=n-1;k>=0;k--)bits.push((v>>>k)&1);}
+ put(4,4);put(bytes.length,ver>9?16:8);bytes.forEach(function(b){put(b,8);});
+ var capBits=cap*8;put(0,Math.min(4,capBits-bits.length));
+ while(bits.length%8)bits.push(0);
+ var data=[];for(i=0;i<bits.length;i+=8){var x=0;for(j=0;j<8;j++)x=x*2+bits[i+j];data.push(x);}
+ for(var pad=0xEC;data.length<cap;pad^=0xEC^0x11)data.push(pad);
+ function mul(a,b){var z=0;for(var k=7;k>=0;k--){z=(z<<1)^((z>>>7)*0x11D);z^=((b>>>k)&1)*a;}return z;}
+ var d=ECC[ver-1],div=[];for(i=0;i<d;i++)div.push(0);div[d-1]=1;
+ var root=1;for(i=0;i<d;i++){for(j=0;j<d;j++){div[j]=mul(div[j],root);if(j+1<d)div[j]^=div[j+1];}root=mul(root,2);}
+ function rs(dt){var r=[];for(var k=0;k<d;k++)r.push(0);dt.forEach(function(b){var f=b^r.shift();r.push(0);div.forEach(function(c,k){r[k]^=mul(c,f);});});return r;}
+ var nb=BLK[ver-1],rawCw=Math.floor(raw(ver)/8),nShort=nb-rawCw%nb,shortLen=Math.floor(rawCw/nb),blocks=[],k=0;
+ for(i=0;i<nb;i++){var dat=data.slice(k,k+shortLen-d+(i<nShort?0:1));k+=dat.length;var e=rs(dat);if(i<nShort)dat.push(0);blocks.push(dat.concat(e));}
+ var all=[];for(i=0;i<blocks[0].length;i++)blocks.forEach(function(b,jj){if(i!==shortLen-d||jj>=nShort)all.push(b[i]);});
+ var m=[],fn=[];for(i=0;i<size;i++){m.push(new Array(size).fill(false));fn.push(new Array(size).fill(false));}
+ function set(x,y,c){m[y][x]=c;fn[y][x]=true;}
+ for(i=0;i<size;i++){set(6,i,i%2===0);set(i,6,i%2===0);}
+ function finder(x,y){for(var dy=-4;dy<=4;dy++)for(var dx=-4;dx<=4;dx++){var dist=Math.max(Math.abs(dx),Math.abs(dy)),xx=x+dx,yy=y+dy;if(xx>=0&&xx<size&&yy>=0&&yy<size)set(xx,yy,dist!==2&&dist!==4);}}
+ finder(3,3);finder(size-4,3);finder(3,size-4);
+ var pos=[];if(ver>1){var na=Math.floor(ver/7)+2,step=Math.ceil((ver*4+4)/(na*2-2))*2;pos=[6];for(var p=size-7;pos.length<na;p-=step)pos.splice(1,0,p);}
+ for(i=0;i<pos.length;i++)for(j=0;j<pos.length;j++){
+  if((i===0&&j===0)||(i===0&&j===pos.length-1)||(i===pos.length-1&&j===0))continue;
+  for(var ay=-2;ay<=2;ay++)for(var ax=-2;ax<=2;ax++)set(pos[i]+ax,pos[j]+ay,Math.max(Math.abs(ax),Math.abs(ay))!==1);}
+ function fmt(mask){var dd=mask,r=dd;for(var q=0;q<10;q++)r=(r<<1)^((r>>>9)*0x537);var b=((dd<<10)|r)^0x5412;
+  function bt(n){return((b>>>n)&1)!==0;}
+  for(var q=0;q<=5;q++)set(8,q,bt(q));set(8,7,bt(6));set(8,8,bt(7));set(7,8,bt(8));for(q=9;q<15;q++)set(14-q,8,bt(q));
+  for(q=0;q<8;q++)set(size-1-q,8,bt(q));for(q=8;q<15;q++)set(8,size-15+q,bt(q));set(8,size-8,true);}
+ fmt(0);
+ if(ver>=7){var r2=ver;for(i=0;i<12;i++)r2=(r2<<1)^((r2>>>11)*0x1F25);var vb=(ver<<12)|r2;
+  for(i=0;i<18;i++){var c=((vb>>>i)&1)!==0,a=size-11+i%3,b2=Math.floor(i/3);set(a,b2,c);set(b2,a,c);}}
+ var n=0;
+ for(var right=size-1;right>=1;right-=2){if(right===6)right=5;
+  for(var vert=0;vert<size;vert++)for(j=0;j<2;j++){var xx=right-j,up=((right+1)&2)===0,yy=up?size-1-vert:vert;
+   if(!fn[yy][xx]&&n<all.length*8){m[yy][xx]=((all[n>>>3]>>>(7-(n&7)))&1)!==0;n++;}}}
+ for(var y=0;y<size;y++)for(var x2=0;x2<size;x2++)if(!fn[y][x2]&&(x2+y)%2===0)m[y][x2]=!m[y][x2];
+ return m;
+}
+function svg(text){
+ var m=qr(text),n=m.length,q=4,s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+(n+2*q)+' '+(n+2*q)+'" shape-rendering="crispEdges" role="img" aria-label="QR"><rect width="100%" height="100%" fill="#fff"/><path fill="#000" d="';
+ for(var y=0;y<n;y++)for(var x=0;x<n;x++)if(m[y][x])s+='M'+(x+q)+' '+(y+q)+'h1v1h-1z';
+ return s+'"/></svg>';
+}
+function draw(){
+ var u=document.getElementById("url").value||"https://ejemplo.invalid";
+ try{var s=svg(u);document.getElementById("qrbox").innerHTML=s;document.getElementById("qrprint").innerHTML=s;}
+ catch(e){document.getElementById("qrbox").textContent=e.message;}
+}
+function lang(l){document.documentElement.lang=l;document.getElementById("bes").className=l==="es"?"on":"";document.getElementById("ben").className=l==="en"?"on":"";try{localStorage.setItem("l",l);}catch(e){}}
+document.getElementById("bes").onclick=function(){lang("es");};
+document.getElementById("ben").onclick=function(){lang("en");};
+document.getElementById("gen").onclick=draw;
+document.getElementById("prt").onclick=function(){window.print();};
+Array.prototype.forEach.call(document.querySelectorAll("button.copy"),function(b){b.onclick=function(){
+ var t=document.getElementById(b.getAttribute("data-c")).textContent;
+ if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){});};});
+var u0=location.href;if(/^https?:/.test(u0))document.getElementById("url").value=u0;
+var sl=null;try{sl=localStorage.getItem("l");}catch(e){}
+lang(sl||((navigator.language||"es").slice(0,2)==="en"?"en":"es"));
+draw();
+})();
+</script>
+</body>
+</html>
